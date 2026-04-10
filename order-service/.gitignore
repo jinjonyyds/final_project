@@ -1,0 +1,23 @@
+# build
+target/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# env
+.env
+
+# Spring
+application-local.properties
+
+# Docker data (if mounted)
+data/
